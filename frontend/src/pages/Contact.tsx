@@ -96,7 +96,7 @@ const Contact = () => {
                   Mon-Fri from 8am to 5pm.
                 </p>
                 <a href="tel:+1234567890" className="text-sanjeevani-primary mt-2">
-                  +91-8303769534S
+                  +91-9918SSSSSS
                 </a>
               </CardContent>
             </Card>

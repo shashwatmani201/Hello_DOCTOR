@@ -13,7 +13,7 @@ const NavBar: React.FC = () => {
         {/* Logo Section */}
         <div className="flex items-center space-x-2">
           <HeartPulse size={28} className="text-sanjeevani-primary" />
-          <span className="text-2xl font-bold text-sanjeevani-secondary">Digi_Sanjeevani</span>
+          <span className="text-2xl font-bold text-sanjeevani-secondary">Hello_Doctor</span>
         </div>
 
         {/* Navigation Links */}

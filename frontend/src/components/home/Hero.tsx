@@ -26,7 +26,7 @@ const Hero = () => {
         {/* 👉 Text Section (Right) */}
         <div className="md:w-1/2 flex flex-col justify-center md:pl-10 text-center md:text-left">
           <h1 className="text-4xl md:text-5xl font-bold text-sanjeevani-dark">
-            Digi_Sanjeevani
+            Hello_Doctor
           </h1>
 
           <div className="bg-white rounded-full inline-flex items-center px-6 py-2 my-4">

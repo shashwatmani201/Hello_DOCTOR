@@ -50,7 +50,7 @@ const Footer = () => {
           <div className="md:col-span-2">
             <div className="flex items-center space-x-2 mb-4">
               <HeartPulse size={24} className="text-sanjeevani-primary" />
-              <span className="text-xl font-bold text-sanjeevani-secondary">Digi_Sanjeevani</span>
+              <span className="text-xl font-bold text-sanjeevani-secondary">Hello_Doctor</span>
             </div>
             <p className="text-gray-600 mb-4">
               Empowering you with AI-driven healthcare solutions for better well-being and proactive health management.
@@ -99,7 +99,7 @@ const Footer = () => {
         
         <div className="mt-12 pt-8 border-t border-gray-200">
           <p className="text-gray-500 text-center text-sm">
-            &copy; {new Date().getFullYear()} Digi_Sanjeevani. All rights reserved.
+            &copy; {new Date().getFullYear()} Hello_Doctor. All rights reserved.
             <span className="block sm:inline sm:ml-4">
               Disclaimer: This platform is for informational purposes only and is not a substitute for professional medical advice.
             </span>

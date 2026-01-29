@@ -1,3 +1,7 @@
-echo "backend/.env" >> .gitignore
-echo "venv/" >> .gitignore
-echo "__pycache__/" >> .gitignore
+venv/
+backend/.env
+__pycache__/
+*.pyc
+node_modules/
+venv/
+backend/.env
